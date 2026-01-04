@@ -1,0 +1,11 @@
+Extension:
+
+Icons: 
+VSCODEICONS
+
+Theme:
+1. Jellyfish Theme
+2. Github Theme
+3. Material Theme
+
+# Live Preview theme
